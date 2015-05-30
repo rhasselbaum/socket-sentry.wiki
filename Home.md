@@ -1,4 +1,4 @@
-# <a name="It's_your_'Net."></a>[![](http://wiki.socket-sentry.googlecode.com/hg/ScreenshotBanner.png)](http://code.google.com/p/socket-sentry/wiki/GuidedTour)It's your 'Net.[](#It's_your_'Net.)
+# <a name="It's_your_'Net."></a>[![](/rhasselbaum/socket-sentry/wiki//ScreenshotBanner.png)](http://code.google.com/p/socket-sentry/wiki/GuidedTour)It's your 'Net.[](#It's_your_'Net.)
 
 * * *
 
