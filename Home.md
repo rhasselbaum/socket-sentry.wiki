@@ -1,8 +1,8 @@
-# <a name="It's_your_'Net."></a>[![](/rhasselbaum/socket-sentry/wiki//ScreenshotBanner.png)](http://code.google.com/p/socket-sentry/wiki/GuidedTour)It's your 'Net.[](#It's_your_'Net.)
+# <a name="It's_your_'Net."></a>[![](/rhasselbaum/socket-sentry/wiki//ScreenshotBanner.png)](/rhasselbaum/socket-sentry/wiki/Guided-Tour)It's your 'Net.[](#It's_your_'Net.)
 
 * * *
 
-# <a name="Latest_release:"></a>Latest release: [0.9.3](/p/socket-sentry/wiki/GetSoftware)[](#Latest_release:)
+# <a name="Latest_release:"></a>Latest release: [0.9.3](/rhasselbaum/socket-sentry/wiki/Get-Software)[](#Latest_release:)
 
 Socket Sentry is a KDE Plasma widget that displays real-time network traffic on your Linux computer. It shows you which processes are communicating with which hosts, current data transfer rates, protocols, and more. Socket Sentry combines the best parts of tools like [iftop](http://www.ex-parrot.com/pdw/iftop) and [netstat](http://en.wikipedia.org/wiki/Netstat) in a modern desktop interface that's approachable and easy-to-use.
 
@@ -31,10 +31,10 @@ It's the right tool to answer all kinds of questions about the software running 
 *   Is someone connected to my SSH/Samba/FTP/CUPS/Web/Other server right now?
 *   The network printer won't print. Is the job being sent to it?
 
-Keep constant tabs on your computer's network activity by placing it on your desktop, or add it as a panel icon to keep it out of the way until you need it. Worried about it slowing down your system? So are we! That's why we've designed it to [minimize its impact](/p/socket-sentry/wiki/FrequentlyAskedQuestions#How_can_I_reduce_CPU_overhead?) on your PC's resources, especially when it's iconified. Learn more by visiting our [FrequentlyAskedQuestions](/p/socket-sentry/wiki/FrequentlyAskedQuestions) page and take the [GuidedTour](/p/socket-sentry/wiki/GuidedTour) to see some additional screenshots. If it sounds good to you, head over to the [GetSoftware](/p/socket-sentry/wiki/GetSoftware) page to get started.
+Keep constant tabs on your computer's network activity by placing it on your desktop, or add it as a panel icon to keep it out of the way until you need it. Worried about it slowing down your system? So are we! That's why we've designed it to [minimize its impact](/rhasselbaum/socket-sentry/wiki/Frequently-Asked-Questions#How_can_I_reduce_CPU_overhead?) on your PC's resources, especially when it's iconified. Learn more by visiting our [FrequentlyAskedQuestions](/rhasselbaum/socket-sentry/wiki/Frequently-Asked-Questions) page and take the [GuidedTour](/rhasselbaum/socket-sentry/wiki/Guided-Tour) to see some additional screenshots. If it sounds good to you, head over to the [GetSoftware](/rhasselbaum/socket-sentry/wiki/Get-Software) page to get started.
 
 Socket Sentry is free software distributed under the [GNU General Public License](http://www.gnu.org/licenses/gpl.html). If you find it useful, please spread the word. We also appreciate your feedback in our [discussion group](http://groups.google.com/group/socket-sentry).
 
 # <a name="For_developers"></a>For developers[](#For_developers)
 
-In addition to the graphical widget, Socket Sentry provides a generalized [D-Bus](http://www.freedesktop.org/wiki/Software/dbus) interface atop its data collection service that can be used by other [authorized](/p/socket-sentry/wiki/FrequentlyAskedQuestions#Security) software components to get real-time network traffic updates from the host PC. This module has no dependencies on KDE. It only requires some non-GUI Qt packages, [libpcap](http://www.tcpdump.org/), and of course, D-Bus. If you are interested in integrating with the D-Bus service, take a look at the <tt>socketsentry-service</tt> subproject in the source tree and the <tt>SsReceiver.cpp</tt> file, which shows a simple example of a command line client that connects to the service and dumps the data it receives to the console.
+In addition to the graphical widget, Socket Sentry provides a generalized [D-Bus](http://www.freedesktop.org/wiki/Software/dbus) interface atop its data collection service that can be used by other [authorized](/rhasselbaum/socket-sentry/wiki/Frequently-Asked-Questions#Security) software components to get real-time network traffic updates from the host PC. This module has no dependencies on KDE. It only requires some non-GUI Qt packages, [libpcap](http://www.tcpdump.org/), and of course, D-Bus. If you are interested in integrating with the D-Bus service, take a look at the <tt>socketsentry-service</tt> subproject in the source tree and the <tt>SsReceiver.cpp</tt> file, which shows a simple example of a command line client that connects to the service and dumps the data it receives to the console.
